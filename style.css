@@ -1,0 +1,221 @@
+:root {
+  --primary: #2563eb;
+  --dark: #0f172a;
+  --light: #f8fafc;
+  --card: #ffffff;
+  --text: #1e293b;
+  --muted: #64748b;
+  --success: #16a34a;
+  --danger: #dc2626;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  background: var(--light);
+  color: var(--text);
+}
+
+/* ---------- NAVBAR ---------- */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--dark);
+  color: white;
+  padding: 14px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 22px;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: #e5e7eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: white;
+}
+
+/* ---------- HOME HERO ---------- */
+.home-hero {
+  min-height: 90vh;
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.home-hero h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.home-hero p {
+  font-size: 18px;
+  opacity: 0.9;
+}
+
+.home-buttons {
+  margin-top: 30px;
+  display: flex;
+  gap: 20px;
+}
+
+.btn {
+  padding: 12px 26px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  background: white;
+  color: var(--primary);
+}
+
+.btn.outline {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+}
+
+/* ---------- HEADER ---------- */
+header {
+  padding: 30px 20px;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 8px;
+}
+
+/* ---------- MAIN GRID ---------- */
+.main {
+  padding: 30px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+/* ---------- CARD ---------- */
+.card {
+  background: var(--card);
+  padding: 22px;
+  border-radius: 18px;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ---------- CAMERA ---------- */
+.camera {
+  width: 100%;
+  border-radius: 12px;
+  border: 2px solid #e5e7eb;
+}
+
+/* ---------- SENSOR ---------- */
+.sensor {
+  margin: 18px 0;
+}
+
+.sensor label {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+}
+
+progress {
+  width: 100%;
+  height: 14px;
+  border-radius: 20px;
+}
+
+/* ---------- RESULTS ---------- */
+.result-box {
+  text-align: center;
+  padding: 14px;
+  border-radius: 12px;
+  background: #f1f5f9;
+  margin-bottom: 12px;
+}
+
+.result-box h3 {
+  margin: 5px 0 0;
+}
+
+.status {
+  text-align: center;
+  margin-top: 12px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+/* ---------- BUTTON ---------- */
+button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+/* ---------- TABLE ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+th {
+  background: #e2e8f0;
+  padding: 10px;
+}
+
+td {
+  padding: 8px;
+  text-align: center;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+td img {
+  width: 46px;
+  border-radius: 6px;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  text-align: center;
+  padding: 14px;
+  background: #e5e7eb;
+  color: #475569;
+}

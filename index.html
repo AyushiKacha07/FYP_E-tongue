@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>E-Tongue Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+<!-- Code injected by Five-server -->
+  <script async data-id="five-server" data-file="c:\Users\Admin\Documents\AyushiKacha29\OneDrive\Desktop\FYP\index.html" type="application/javascript" src="/fiveserver.js"></script>
+  </head>
+<body>
+
+<nav>
+  <h2>E-Tongue System</h2>
+  <ul>
+    <li><a href="index.html">Dashboard</a></li>
+    <li><a href="about.html">About Project</a></li>
+  </ul>
+</nav>
+
+<header>
+  <h1>🧪 E-Tongue Live Analysis Dashboard</h1>
+  <p>ESP32 & ESP32-CAM Based Taste and Adulteration Detection</p>
+</header>
+
+<section class="main">
+
+  <!-- Camera -->
+  <div class="card">
+    <h2>Live Sample View</h2>
+    <img src="http://ESP32_CAM_IP" class="camera">
+    <span class="badge live">LIVE</span>
+  </div>
+  
+
+  <!-- Sensors -->
+  <div class="card">
+    <h2>Sensor Readings</h2>
+
+    <div class="sensor">
+      <label>pH</label>
+      <progress id="phBar" max="1023"></progress>
+      <span id="ph">--</span>
+    </div>
+
+    <div class="sensor">
+      <label>TDS</label>
+      <progress id="tdsBar" max="1023"></progress>
+      <span id="tds">--</span>
+    </div>
+
+    <div class="sensor">
+      <label>Conductivity</label>
+      <progress id="condBar" max="1023"></progress>
+      <span id="cond">--</span>
+    </div>
+  </div>
+
+  <!-- Results -->
+  <div class="card result">
+    <h2>Analysis Result</h2>
+    <div class="result-box">
+      <p>Taste Profile</p>
+      <h3 id="taste">--</h3>
+    </div>
+    <div class="result-box">
+      <p>Sample Quality</p>
+      <h3 id="purity">--</h3>
+    </div>
+    <div class="status" id="statusText">Waiting for data…</div>
+  </div>
+
+  <!-- Capture -->
+  <div class="card">
+    <h2>📸 Sample Capture</h2>
+    <button onclick="captureSample()">Capture & Save Sample</button>
+    <p id="captureStatus">No capture yet</p>
+  </div>
+
+  <!-- History -->
+  <div class="card">
+    <h2>📁 Sample History</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Time</th>
+          <th>pH</th>
+          <th>TDS</th>
+          <th>Cond</th>
+          <th>Taste</th>
+          <th>Quality</th>
+          <th>Image</th>
+        </tr>
+      </thead>
+      <tbody id="historyTable"></tbody>
+    </table>
+  </div>
+
+</section>
+
+<footer>
+  <p>Final Year / Mini Project • Ayushi</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
